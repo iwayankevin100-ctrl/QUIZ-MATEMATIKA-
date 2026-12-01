@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Belajar Matematika - Fungsi</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: linear-gradient(135deg, #2563eb, #7c3aed);
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+nav {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 8px #0001;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: bold;
+    margin: 8px;
+    display: inline-block;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 22px;
+    margin: 20px 0;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #0001;
+}
+
+h2 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+h3 {
+    margin: 15px 0 8px;
+}
+
+p {
+    line-height: 1.7;
+    margin: 8px 0;
+}
+
+.rumus {
+    background: #eff6ff;
+    border-left: 5px solid #2563eb;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 6px 0;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.option {
+    display: block;
+    width: 100%;
+    text-align: left;
+    background: #e2e8f0;
+    color: #1e293b;
+    margin: 8px 0;
+}
+
+.option:hover {
+    background: #bfdbfe;
+}
+
+.result {
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+input {
+    padding: 12px;
+    width: 100%;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    margin: 10px 0;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>📚 Belajar Matematika</h1>
+    <p>Fungsi Komposisi dan Fungsi Invers</p>
+    <p>Belajar mudah, menyenangkan, dan interaktif!</p>
+</header>
+
+<nav>
+    <a href="#materi">Materi</a>
+    <a href="#contoh">Contoh</a>
+    <a href="#latihan">Latihan</a>
+    <a href="#game">Mini Game</a>
+</nav>
+
+<div class="container">
+
+<section class="card" id="materi">
+    <h2>📖 1. Fungsi Komposisi</h2>
+
+    <p>
+    Fungsi komposisi adalah penggabungan dua fungsi atau lebih
+    sehingga menghasilkan fungsi baru.
+    </p>
+
+    <div class="rumus">
+        (f o g)(x) = f(g(x))
+    </div>
+
+    <h3>Contoh:</h3>
+    <p>Diketahui:</p>
+    <p>f(x) = 2x + 3</p>
+    <p>g(x) = x + 1</p>
+
+    <p>Ditanya: (f o g)(x)</p>
+
+    <p>Penyelesaian:</p>
+    <p>f(g(x)) = 2(x + 1) + 3</p>
+    <p>= 2x + 2 + 3</p>
+
+    <div class="rumus">
+        Hasil = 2x + 5
+    </div>
+</section>
+
+<section class="card">
+    <h2>📖 2. Fungsi Invers</h2>
+
+    <p>
+    Fungsi invers adalah fungsi kebalikan yang mengembalikan
+    hasil suatu fungsi ke nilai asalnya.
+    </p>
+
+    <div class="rumus">
+        f(x) = ax + b
+        <br><br>
+        f⁻¹(x) = (x - b) / a
+    </div>
+
+    <h3>Contoh:</h3>
+    <p>Diketahui f(x) = 2x + 4</p>
+    <p>Misalkan y = 2x + 4</p>
+    <p>Tukar x dan y:</p>
+    <p>x = 2y + 4</p>
+    <p>2y = x - 4</p>
+    <p>y = (x - 4) / 2</p>
+
+    <div class="rumus">
+        Hasil: f⁻¹(x) = (x - 4) / 2
+    </div>
+</section>
+
+<section class="card" id="contoh">
+    <h2>✏️ 3. Contoh Soal</h2>
+
+    <h3>Soal 1 - Fungsi Komposisi</h3>
+    <p>Jika f(x) = x + 2 dan g(x) = 2x,
+    tentukan (f o g)(x)!</p>
+    <p>Jawaban:</p>
+    <p>f(g(x)) = 2x + 2</p>
+
+    <h3>Soal 2 - Fungsi Invers</h3>
+    <p>Jika f(x) = x + 5, tentukan inversnya!</p>
+    <p>Jawaban:</p>
+    <p>f⁻¹(x) = x - 5</p>
+</section>
+
+<section class="card" id="latihan">
+    <h2>📝 4. Latihan Soal</h2>
+    <p>Pilih jawaban yang benar untuk setiap soal!</p>
+
+    <div id="quiz"></div>
+    <p class="result" id="score"></p>
+    <button onclick="checkQuiz()">Periksa Jawaban</button>
+    <button onclick="resetQuiz()">Ulangi Latihan</button>
+</section>
+
+<section class="card" id="game">
+    <h2>🎮 5. Mini Game Matematika</h2>
+    <p>Jawab soal dengan benar untuk mendapatkan poin!</p>
+
+    <h3 id="question">Klik mulai untuk bermain!</h3>
+
+    <div id="answers"></div>
+
+    <p class="result" id="gameResult"></p>
+    <p>⭐ Skor: <span id="points">0</span></p>
+
+    <button onclick="startGame()">Mulai Game</button>
+</section>
+
+</div>
+
+<footer>
+    <p>Media Pembelajaran Matematika</p>
+    <p>Fungsi Komposisi dan Fungsi Invers</p>
+    <p>Semangat Belajar! 🚀</p>
+</footer>
+
+<script>
+
+// LATIHAN SOAL
+const questions = [
+{
+    q: "Jika f(x) = x + 2 dan g(x) = 2x, maka (f o g)(x) adalah...",
+    options: ["2x + 2", "x + 2", "2x + 4", "x + 4"],
+    answer: 0
+},
+{
+    q: "Jika f(x) = 3x + 6, maka inversnya adalah...",
+    options: ["3x - 6", "(x - 6)/3", "(x + 6)/3", "x + 3"],
+    answer: 1
+},
+{
+    q: "Jika f(x) = 2x dan g(x) = x + 3, maka (f o g)(x) adalah...",
+    options: ["2x + 3", "2x + 6", "x + 6", "2x"],
+    answer: 1
+},
+{
+    q: "Jika f(x) = x - 4, maka inversnya adalah...",
+    options: ["x - 4", "x + 4", "4 - x", "2x"],
+    answer: 1
+},
+{
+    q: "Fungsi komposisi ditulis dengan simbol...",
+    options: ["f + g", "f - g", "f o g", "f x g"],
+    answer: 2
+}
+];
+
+function showQuiz() {
+    let html = "";
+
+    questions.forEach((q, i) => {
+        html += `<h3>${i+1}. ${q.q}</h3>`;
+
+        q.options.forEach((opt, j) => {
+            html += `
+            <label style="display:block;margin:10px 0;">
+                <input type="radio" name="q${i}" value="${j}" style="width:auto;">
+                ${opt}
+            </label>`;
+        });
+    });
+
+    document.getElementById("quiz").innerHTML = html;
+}
+
+function checkQuiz() {
+    let score = 0;
+
+    questions.forEach((q, i) => {
+        let selected = document.querySelector(
+            'input[name="q'+i+'"]:checked'
+        );
+
+        if (selected && Number(selected.value) === q.answer) {
+            score++;
+        }
+    });
+
+    document.getElementById("score").innerHTML =
+        "Nilai kamu: " + score + " / " + questions.length +
+        "<br>" + (score === 5 ? "Hebat! Semua benar! 🎉" :
+        "Tetap semangat belajar! 💪");
+}
+
+function resetQuiz() {
+    showQuiz();
+    document.getElementById("score").innerHTML = "";
+}
+
+showQuiz();
+
+
+// MINI GAME
+const games = [
+{
+    q: "f(x) = x + 3. Berapakah f(2)?",
+    a: ["4", "5", "6"],
+    correct: 1
+},
+{
+    q: "f(x) = 2x. Berapakah f(4)?",
+    a: ["6", "8", "10"],
+    correct: 1
+},
+{
+    q: "Invers dari f(x) = x + 7 adalah...",
+    a: ["x - 7", "x + 7", "7x"],
+    correct: 0
+},
+{
+    q: "f(x) = x + 2 dan g(x) = 2x. Berapa (f o g)(x)?",
+    a: ["2x + 2", "2x + 4", "x + 2"],
+    correct: 0
+},
+{
+    q: "Jika f(x) = 3x, berapakah f(2)?",
+    a: ["5", "6", "9"],
+    correct: 1
+}
+];
+
+let current = 0;
+let points = 0;
+
+function startGame() {
+    current = 0;
+    points = 0;
+
+    document.getElementById("points").innerText = points;
+    document.getElementById("gameResult").innerText = "";
+
+    showGame();
+}
+
+function showGame() {
+    if (current >= games.length) {
+        document.getElementById("question").innerText =
+            "🎉 Game Selesai!";
+
+        document.getElementById("answers").innerHTML = "";
+
+        document.getElementById("gameResult").innerText =
+            "Skor akhir kamu: " + points + " dari 5";
+
+        return;
+    }
+
+    let q = games[current];
+
+    document.getElementById("question").innerText =
+        (current + 1) + ". " + q.q;
+
+    let html = "";
+
+    q.a.forEach((answer, i) => {
+        html += `<button class="option" onclick="answerGame(${i})">
+        ${answer}</button>`;
+    });
+
+    document.getElementById("answers").innerHTML = html;
+}
+
+function answerGame(choice) {
+    if (choice === games[current].correct) {
+        points++;
+        document.getElementById("gameResult").innerText =
+            "Benar! Hebat! 🎉";
+    } else {
+        document.getElementById("gameResult").innerText =
+            "Belum tepat, tetap semangat!";
+    }
+
+    document.getElementById("points").innerText = points;
+
+    current++;
+
+    setTimeout(showGame, 700);
+}
+
+</script>
+
+</body>
+</html>
